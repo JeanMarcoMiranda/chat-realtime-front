@@ -61,9 +61,9 @@ Follow these instructions to set up the project locally.
 ### Installation
 
 1. **Clone the repository**
-2. **Navigate to the frontend directory**
+2. **Navigate to the project directory**
    ```bash
-   cd frontend
+   cd chat-realtime-front
    ```
 3. **Install dependencies**
    ```bash
