@@ -1,29 +1,34 @@
 <script setup lang="ts">
-import dayjs from 'dayjs';
-import relativeTime from 'dayjs/plugin/relativeTime';
-import type { Message } from '../types/chat.types';
-
-dayjs.extend(relativeTime)
+import { Avatar, AvatarFallback, AvatarImage } from '@/components/ui/avatar'
+import { Card } from '@/components/ui/card'
+import dayjs from 'dayjs'
+import type { Message } from '../types/chat.types'
 
 defineProps<{
     message: Message;
-    isOwnMessage: boolean
-}>()
+    isOwnMessage: boolean;
+}>();
 </script>
 
 <template>
-    <div :class="['flex mb-4', isOwnMessage ? 'justify-end' : 'justify-start']">
-        <div :class="[
-            'max-w-[70%] px-4 py-2 rounded-lg shadow-sm',
-            isOwnMessage ? 'bg-blue-600 text-white rounded-br-none' : 'bg-gray-200 text-gray-800 rounded-bl-none'
-        ]">
-            <p v-if="!isOwnMessage" class="text-xs font-bold mb-1 opacity-75">
-                {{ message.nickname }}
-            </p>
-            <p class="text-sm">{{ message.content }}</p>
-            <p class="text-[10px] mt-1 text-right opacity-70">
-                {{ dayjs(message.timestamp).format('HH:mm') }}
-            </p>
+    <div :class="['flex gap-3 mb-6', isOwnMessage ? 'flex-row-reverse' : 'flex-row']">
+        <Avatar class="h-9 w-9 border">
+            <AvatarImage :src="`https://api.dicebear.com/7.x/avataaars/svg?seed=${message.nickname}`" />
+            <AvatarFallback>{{ message.nickname.substring(0, 2).toUpperCase() }}</AvatarFallback>
+        </Avatar>
+
+        <div :class="['flex flex-col gap-1', isOwnMessage ? 'items-end' : 'items-start']">
+            <div class="flex items-center gap-2">
+                <span class="text-xs font-semibold text-muted-foreground">{{ message.nickname }}</span>
+                <span class="text-[10px] text-muted-foreground">{{ dayjs(message.timestamp).format('HH:mm') }}</span>
+            </div>
+
+            <Card :class="[
+                'px-4 py-2 text-sm shadow-sm max-w-md',
+                isOwnMessage ? 'bg-primary text-primary-foreground' : 'bg-secondary'
+            ]">
+                {{ message.content }}
+            </Card>
         </div>
     </div>
 </template>
