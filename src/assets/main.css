@@ -43,8 +43,8 @@
 
 :root {
   --radius: 0.625rem;
-  /* Crema cálido - Background */
-  --background: oklch(0.98 0.015 85);
+  /* Crema suave - Background */
+  --background: oklch(0.98 0.01 85);
   /* Negro carbón - Foreground */
   --foreground: oklch(0.25 0.01 270);
   /* Blanco roto - Card */
@@ -53,97 +53,97 @@
   /* Blanco roto - Popover */
   --popover: oklch(0.99 0.005 90);
   --popover-foreground: oklch(0.25 0.01 270);
-  /* Rojo Escarlata - Primary */
-  --primary: oklch(0.55 0.22 25);
+  /* Rojo Coral vibrante - Primary (#E63946) */
+  --primary: oklch(0.6 0.2 15);
   --primary-foreground: oklch(0.99 0.005 90);
   /* Gris medio - Secondary */
-  --secondary: oklch(0.5 0.01 270);
+  --secondary: oklch(0.52 0.01 270);
   --secondary-foreground: oklch(0.99 0.005 90);
   /* Gris claro - Muted */
-  --muted: oklch(0.92 0.005 270);
-  --muted-foreground: oklch(0.45 0.01 270);
-  /* Verde azulado - Accent */
-  --accent: oklch(0.52 0.12 200);
+  --muted: oklch(0.93 0.005 270);
+  --muted-foreground: oklch(0.48 0.01 270);
+  /* Azul petróleo - Accent (#457B9D) */
+  --accent: oklch(0.55 0.08 235);
   --accent-foreground: oklch(0.99 0.005 90);
-  /* Rojo Escarlata más intenso - Destructive */
-  --destructive: oklch(0.55 0.22 25);
+  /* Rojo más intenso - Destructive */
+  --destructive: oklch(0.58 0.22 15);
   /* Gris claro - Border */
-  --border: oklch(0.88 0.005 270);
-  --input: oklch(0.88 0.005 270);
-  /* Verde azulado suave - Ring */
-  --ring: oklch(0.52 0.08 200);
+  --border: oklch(0.89 0.005 270);
+  --input: oklch(0.89 0.005 270);
+  /* Azul petróleo suave - Ring */
+  --ring: oklch(0.55 0.06 235);
   /* Paleta de charts */
-  --chart-1: oklch(0.55 0.22 25);
-  /* Rojo Escarlata */
-  --chart-2: oklch(0.52 0.12 200);
-  /* Verde azulado */
-  --chart-3: oklch(0.65 0.15 75);
-  /* Dorado */
-  --chart-4: oklch(0.5 0.01 270);
+  --chart-1: oklch(0.6 0.2 15);
+  /* Rojo Coral */
+  --chart-2: oklch(0.55 0.08 235);
+  /* Azul petróleo */
+  --chart-3: oklch(0.7 0.12 50);
+  /* Naranja suave */
+  --chart-4: oklch(0.52 0.01 270);
   /* Gris medio */
-  --chart-5: oklch(0.75 0.05 85);
+  --chart-5: oklch(0.75 0.04 85);
   /* Crema */
   /* Sidebar */
   --sidebar: oklch(0.99 0.005 90);
   --sidebar-foreground: oklch(0.25 0.01 270);
-  --sidebar-primary: oklch(0.55 0.22 25);
+  --sidebar-primary: oklch(0.6 0.2 15);
   --sidebar-primary-foreground: oklch(0.99 0.005 90);
-  --sidebar-accent: oklch(0.52 0.12 200);
+  --sidebar-accent: oklch(0.55 0.08 235);
   --sidebar-accent-foreground: oklch(0.99 0.005 90);
-  --sidebar-border: oklch(0.88 0.005 270);
-  --sidebar-ring: oklch(0.52 0.08 200);
+  --sidebar-border: oklch(0.89 0.005 270);
+  --sidebar-ring: oklch(0.55 0.06 235);
 }
 
 .dark {
   /* Negro carbón - Background */
   --background: oklch(0.2 0.01 270);
   /* Crema cálido - Foreground */
-  --foreground: oklch(0.98 0.015 85);
+  --foreground: oklch(0.98 0.01 85);
   /* Negro más claro - Card */
   --card: oklch(0.25 0.01 270);
-  --card-foreground: oklch(0.98 0.015 85);
+  --card-foreground: oklch(0.98 0.01 85);
   /* Negro más claro - Popover */
   --popover: oklch(0.25 0.01 270);
-  --popover-foreground: oklch(0.98 0.015 85);
-  /* Rojo Escarlata brillante - Primary */
-  --primary: oklch(0.6 0.24 25);
-  --primary-foreground: oklch(0.98 0.015 85);
+  --popover-foreground: oklch(0.98 0.01 85);
+  /* Rojo Coral brillante - Primary */
+  --primary: oklch(0.65 0.22 15);
+  --primary-foreground: oklch(0.98 0.01 85);
   /* Gris oscuro - Secondary */
   --secondary: oklch(0.35 0.01 270);
-  --secondary-foreground: oklch(0.98 0.015 85);
+  --secondary-foreground: oklch(0.98 0.01 85);
   /* Gris oscuro - Muted */
   --muted: oklch(0.3 0.01 270);
   --muted-foreground: oklch(0.7 0.01 270);
-  /* Verde azulado brillante - Accent */
-  --accent: oklch(0.6 0.14 200);
-  --accent-foreground: oklch(0.98 0.015 85);
-  /* Rojo Escarlata brillante - Destructive */
-  --destructive: oklch(0.6 0.24 25);
+  /* Azul petróleo brillante - Accent */
+  --accent: oklch(0.62 0.1 235);
+  --accent-foreground: oklch(0.98 0.01 85);
+  /* Rojo brillante - Destructive */
+  --destructive: oklch(0.65 0.22 15);
   /* Borde sutil */
   --border: oklch(1 0 0 / 10%);
   --input: oklch(1 0 0 / 15%);
-  /* Verde azulado - Ring */
-  --ring: oklch(0.6 0.1 200);
+  /* Azul petróleo - Ring */
+  --ring: oklch(0.62 0.08 235);
   /* Paleta de charts modo oscuro */
-  --chart-1: oklch(0.6 0.24 25);
-  /* Rojo Escarlata */
-  --chart-2: oklch(0.6 0.14 200);
-  /* Verde azulado */
-  --chart-3: oklch(0.7 0.17 75);
-  /* Dorado */
-  --chart-4: oklch(0.5 0.01 270);
+  --chart-1: oklch(0.65 0.22 15);
+  /* Rojo Coral */
+  --chart-2: oklch(0.62 0.1 235);
+  /* Azul petróleo */
+  --chart-3: oklch(0.72 0.14 50);
+  /* Naranja suave */
+  --chart-4: oklch(0.52 0.01 270);
   /* Gris */
-  --chart-5: oklch(0.8 0.08 85);
+  --chart-5: oklch(0.8 0.06 85);
   /* Crema claro */
   /* Sidebar modo oscuro */
   --sidebar: oklch(0.25 0.01 270);
-  --sidebar-foreground: oklch(0.98 0.015 85);
-  --sidebar-primary: oklch(0.6 0.24 25);
-  --sidebar-primary-foreground: oklch(0.98 0.015 85);
-  --sidebar-accent: oklch(0.6 0.14 200);
-  --sidebar-accent-foreground: oklch(0.98 0.015 85);
+  --sidebar-foreground: oklch(0.98 0.01 85);
+  --sidebar-primary: oklch(0.65 0.22 15);
+  --sidebar-primary-foreground: oklch(0.98 0.01 85);
+  --sidebar-accent: oklch(0.62 0.1 235);
+  --sidebar-accent-foreground: oklch(0.98 0.01 85);
   --sidebar-border: oklch(1 0 0 / 10%);
-  --sidebar-ring: oklch(0.6 0.1 200);
+  --sidebar-ring: oklch(0.62 0.08 235);
 }
 
 @layer base {

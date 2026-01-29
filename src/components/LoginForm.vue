@@ -27,7 +27,6 @@ const handleSubmit = () => {
     <div
         class="flex flex-col items-center justify-center min-h-screen bg-gradient-to-br from-background via-muted/30 to-accent/5 p-4">
         <div class="w-full max-w-md space-y-6">
-            <!-- Header decorativo -->
             <div class="text-center space-y-2">
                 <div
                     class="inline-flex items-center justify-center w-16 h-16 rounded-full bg-primary/10 border-2 border-primary/20 mb-4">
@@ -98,7 +97,6 @@ const handleSubmit = () => {
                 </form>
             </Card>
 
-            <!-- Footer decorativo -->
             <div class="text-center">
                 <p class="text-xs text-muted-foreground">
                     Powered by <span class="font-semibold text-accent">WebSocket</span> • Real-time Chat
